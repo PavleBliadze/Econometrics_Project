@@ -1,0 +1,10 @@
+# Course documents (not for publication)
+Ad Econometrics Syllabus 2026 MT2.pdf
+Course Project guidelines.pdf
+
+# Stata by-products and local clutter
+*.log
+*.smcl
+data/clean/
+node_modules/
+__pycache__/
